@@ -44,6 +44,9 @@
     aspect-ratio: 1680 / 1499;
     object-fit: cover;
     object-position: left top;
+    /* Fades both sides into the white page. */
+    -webkit-mask-image: linear-gradient(to right, transparent, rgb(0 0 0 / 15%) 4%, rgb(0 0 0 / 85%) 12%, #000 16%, #000 84%, rgb(0 0 0 / 85%) 88%, rgb(0 0 0 / 15%) 96%, transparent);
+    mask-image: linear-gradient(to right, transparent, rgb(0 0 0 / 15%) 4%, rgb(0 0 0 / 85%) 12%, #000 16%, #000 84%, rgb(0 0 0 / 85%) 88%, rgb(0 0 0 / 15%) 96%, transparent);
   }
 </style>
 </head>
