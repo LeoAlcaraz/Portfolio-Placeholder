@@ -33,7 +33,18 @@
   .track span { flex: none; margin-right: 40px; }
   @keyframes scroll { to { transform: translateX(-50%); } }
   @media (prefers-reduced-motion: reduce) { .track { animation: none; } }
-  img { display: block; flex: 1; min-height: 0; width: 100%; object-fit: contain; object-position: top center; }
+  /* Shows the left 1680px of the 2000px drawing, which centers it. 56px is the banner height. */
+  img {
+    display: block;
+    flex: none;
+    align-self: center;
+    width: min(100%, (100vh - 56px) * 1680 / 1499);
+    width: min(100%, (100dvh - 56px) * 1680 / 1499);
+    height: auto;
+    aspect-ratio: 1680 / 1499;
+    object-fit: cover;
+    object-position: left top;
+  }
 </style>
 </head>
 <body>
